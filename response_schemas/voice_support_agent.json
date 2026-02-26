@@ -1,0 +1,15 @@
+{
+  "agent_name": "Voice Support Agent",
+  "agent_id": "69a05eb8b352750363507f91",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "has_voice": true,
+  "has_knowledge_base": true,
+  "rag_id": "69a05ea0f572c99c0ffb783e",
+  "schema": {
+    "response_text": "string",
+    "confidence": "string",
+    "category": "string"
+  }
+}

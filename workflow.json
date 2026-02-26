@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "chat_agent",
+      "type": "Agent",
+      "label": "Chat Support Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "voice_agent",
+      "type": "Agent",
+      "label": "Voice Support Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "chat_output",
+      "type": "Output",
+      "label": "Chat Response",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "voice_output",
+      "type": "Output",
+      "label": "Voice Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "chat_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "voice_agent"
+    },
+    {
+      "source": "chat_agent",
+      "target": "chat_output"
+    },
+    {
+      "source": "voice_agent",
+      "target": "voice_output"
+    }
+  ]
+}

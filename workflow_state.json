@@ -1,0 +1,33 @@
+{
+  "chat_agent_id": "69a05eb828ff44f54371a2bc",
+  "voice_agent_id": "69a05eb8b352750363507f91",
+  "rag_id": "69a05ea0f572c99c0ffb783e",
+  "rag_name": "customerservicekbiqqj",
+  "pattern": "multiple_independent",
+  "agents": {
+    "chat_agent": {
+      "agent_id": "69a05eb828ff44f54371a2bc",
+      "name": "Chat Support Agent",
+      "type": "json",
+      "has_knowledge_base": true,
+      "has_voice": false,
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    "voice_agent": {
+      "agent_id": "69a05eb8b352750363507f91",
+      "name": "Voice Support Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "has_voice": true,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  }
+}

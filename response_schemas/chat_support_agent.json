@@ -1,0 +1,16 @@
+{
+  "agent_name": "Chat Support Agent",
+  "agent_id": "69a05eb828ff44f54371a2bc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_voice": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a05ea0f572c99c0ffb783e",
+  "schema": {
+    "response_text": "string",
+    "confidence": "string",
+    "category": "string",
+    "follow_up_needed": "boolean"
+  }
+}
